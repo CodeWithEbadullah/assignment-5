@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <a href="../index.html">home</a>
+      <a href="task 1.html">task1</a>
+    <a href="task 2.html">task2</a>
+<a href="task 3.html">task3</a>
+<a href="task 4.html">task4</a>
+<a href="task 6.html">task6</a>
+<br>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+        }
+        .privacy-notice {
+            background-color: #f9f9f9;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-left: 4px solid #333;
+        }
+        .form-section {
+            margin-bottom: 20px;
+        }
+        .form-row {
+            margin-bottom: 15px;
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="email"], input[type="tel"] {
+            width: 300px;
+            padding: 5px;
+            border: 1px solid #ccc;
+        }
+        .designations {
+            margin-top: 20px;
+        }
+        .designation-group {
+            margin-bottom: 10px;
+        }
+        .designation-group label {
+            width: auto;
+            font-weight: normal;
+            margin-right: 15px;
+        }
+        .page-number {
+            text-align: right;
+            margin-top: 30px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Registration Form</h1>
+        
+        <div class="privacy-notice">
+            <p>Of course, all submitted information is kept in the strictest confidence.</p>
+            <p>You always retain control of your information with D.W. Simpson & Co.</p>
+            <p>Our services are always at no cost to you.</p>
+        </div>
+        
+        <form>
+            <div class="form-section">
+                <div class="form-row">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                </div>
+                
+                <div class="form-row">
+                    <label for="address">Address:</label>
+                    <input type="text" id="address" name="address">
+                </div>
+                
+                <div class="form-row">
+                    <label for="city">City:</label>
+                    <input type="text" id="city" name="city">
+                    <label for="state" style="margin-left: 20px;">State/Province:</label>
+                    <input type="text" id="state" name="state">
+                </div>
+                
+                <div class="form-row">
+                    <label for="zip">Zip Code:</label>
+                    <input type="text" id="zip" name="zip">
+                    <label for="country" style="margin-left: 20px;">Country:</label>
+                    <input type="text" id="country" name="country">
+                </div>
+                
+                <div class="form-row">
+                    <label for="home-phone">Phone: (H)</label>
+                    <input type="tel" id="home-phone" name="home-phone">
+                    <label for="fax" style="margin-left: 20px;">Fax:</label>
+                    <input type="tel" id="fax" name="fax">
+                </div>
+                
+                <div class="form-row">
+                    <label for="work-phone">Phone: (W)</label>
+                    <input type="tel" id="work-phone" name="work-phone">
+                    <span style="margin-left: 10px; font-style: italic;">(if able to speak freely)</span>
+                </div>
+                
+                <div class="form-row">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                
+                <div class="form-row">
+                    <label for="company">Company Name:</label>
+                    <input type="text" id="company" name="company">
+                    <span style="margin-left: 10px; font-style: italic;">(optional)</span>
+                </div>
+                
+                <div class="form-row">
+                    <label for="region">Desired Region:</label>
+                    <input type="text" id="region" name="region">
+                    <span style="margin-left: 10px;">Other</span>
+                    <input type="text" style="width: 100px; margin-left: 5px;">
+                </div>
+            </div>
+            
+            <div class="designations">
+                <h3>Professional designations earned:</h3>
+                
+                <div class="designation-group">
+                    <input type="checkbox" id="college-student" name="designations" value="College Student">
+                    <label for="college-student">College Student</label>
+                    
+                    <input type="checkbox" id="actuarial-student" name="designations" value="Actuarial Student">
+                    <label for="actuarial-student">Actuarial Student</label>
+                    
+                    <input type="checkbox" id="acas" name="designations" value="ACAS">
+                    <label for="acas">ACAS</label>
+                    
+                    <input type="checkbox" id="fcas" name="designations" value="FCAS">
+                    <label for="fcas">FCAS</label>
+                    
+                    <input type="checkbox" id="asa" name="designations" value="ASA">
+                    <label for="asa">ASA</label>
+                </div>
+                
+                <div class="designation-group">
+                    <input type="checkbox" id="fsa" name="designations" value="FSA">
+                    <label for="fsa">FSA</label>
+                    
+                    <input type="checkbox" id="ea" name="designations" value="EA">
+                    <label for="ea">EA</label>
+                    
+                    <input type="checkbox" id="cfa" name="designations" value="CFA">
+                    <label for="cfa">CFA</label>
+                    
+                    <input type="checkbox" id="mba" name="designations" value="MBA">
+                    <label for="mba">MBA</label>
+                    
+                    <input type="checkbox" id="maaa" name="designations" value="MAAA">
+                    <label for="maaa">MAAA</label>
+                </div>
+                
+                <div class="designation-group">
+                    <input type="checkbox" id="fia" name="designations" value="FIA">
+                    <label for="fia">FIA</label>
+                    
+                    <input type="checkbox" id="fcia" name="designations" value="FCIA">
+                    <label for="fcia">FCIA</label>
+                    
+                    <input type="checkbox" id="fiaa" name="designations" value="FIAA">
+                    <label for="fiaa">FIAA</label>
+                    
+                    <input type="checkbox" id="financial-engineer" name="designations" value="Financial Engineer">
+                    <label for="financial-engineer">Financial Engineer</label>
+                </div>
+                
+                <div class="designation-group">
+                    <input type="checkbox" id="ms" name="designations" value="M.S.">
+                    <label for="ms">M.S.</label>
+                    
+                    <input type="checkbox" id="phd" name="designations" value="Ph.D.">
+                    <label for="phd">Ph.D.</label>
+                    
+                    <input type="checkbox" id="data-mining" name="designations" value="Data Mining">
+                    <label for="data-mining">Data Mining</label>
+                    
+                    <input type="checkbox" id="quant" name="designations" value="Quant">
+                    <label for="quant">Quant</label>
+                </div>
+                
+                <div class="form-row" style="margin-top: 15px;">
+                    <label for="other-designations">Other Designations:</label>
+                    <input type="text" id="other-designations" name="other-designations" style="width: 400px;">
+                </div>
+            </div>
+            
+            <div class="page-number">32</div>
+        </form>
+    </div>
+</body>
+</html>
+</body>
+</html>
